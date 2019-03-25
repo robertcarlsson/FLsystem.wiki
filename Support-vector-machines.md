@@ -1,0 +1,1 @@
+Information about the support vector machines and how they are used in this project.
